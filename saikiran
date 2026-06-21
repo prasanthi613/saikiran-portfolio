@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kiran Reddy | Salesforce Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #eef7ff, #fdf2ff);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 90vh;
+      background: linear-gradient(135deg, #0070d2, #00c6ff, #8e2de2);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      max-width: 850px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin-bottom: 15px;
+    }
+
+    .hero h3 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #0070d2;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffe600;
+      color: #222;
+      transform: translateY(-3px);
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    }
+
+    nav a {
+      color: #0070d2;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1150px;
+      margin: 45px auto;
+      padding: 35px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+    }
+
+    h2 {
+      font-size: 30px;
+      color: #0070d2;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, #00c6ff, #8e2de2);
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      border-radius: 10px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .skills span {
+      background: linear-gradient(135deg, #e3f2ff, #f1e6ff);
+      padding: 13px;
+      border-radius: 14px;
+      text-align: center;
+      font-weight: 600;
+      color: #004b93;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+
+    .job, .project-card {
+      background: #f8fbff;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      border-left: 6px solid #0070d2;
+    }
+
+    .job h3, .project-card h3 {
+      color: #8e2de2;
+      margin-bottom: 5px;
+    }
+
+    .job h4 {
+      color: #555;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 12px;
+    }
+
+    li {
+      margin-bottom: 9px;
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #e3f2ff, #f7e9ff);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      word-wrap: break-word;
+    }
+
+    .contact-card a {
+      color: #0070d2;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: linear-gradient(135deg, #0070d2, #8e2de2);
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        min-height: auto;
+        padding: 70px 20px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .hero h3 {
+        font-size: 20px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+      }
+
+      section {
+        margin: 25px 15px;
+        padding: 25px;
+      }
+
+      h2 {
+        font-size: 25px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .btn {
+        width: 100%;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>Thirumareddy Sai Kiran Reddy</h1>
+    <h3>Salesforce Developer & Administrator</h3>
+    <p>
+      2+ years of experience in Salesforce CRM, Apex, Triggers,
+      Lightning Web Components, Sales Cloud, Service Cloud, automation,
+      integrations, and reports.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+    <a href="#experience" class="btn">View Experience</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Salesforce Developer and Administrator with hands-on experience
+    in Salesforce Administration, Development, Lightning Experience, Apex,
+    Visualforce, LWC, SOQL, SOSL, Flows, automation, data migration,
+    reports, dashboards, and integrations.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <span>Salesforce CRM</span>
+    <span>Sales Cloud</span>
+    <span>Service Cloud</span>
+    <span>Apex Classes</span>
+    <span>Apex Triggers</span>
+    <span>LWC</span>
+    <span>Visualforce</span>
+    <span>SOQL</span>
+    <span>SOSL</span>
+    <span>Flows</span>
+    <span>Data Loader</span>
+    <span>REST/SOAP API</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Git</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <h3>Associate - Salesforce Developer / Administrator</h3>
+    <h4>Wipro Consulting Pvt Ltd | April 2025 - Present</h4>
+    <p><strong>Project:</strong> Mattel - Contact Center Transformation</p>
+    <ul>
+      <li>Designed and developed 20+ custom objects and 50+ custom fields.</li>
+      <li>Developed 15+ Apex Classes and Triggers.</li>
+      <li>Built 10+ Lightning Web Components to improve UI performance.</li>
+      <li>Automated 25+ business processes using Workflow Rules and Process Builder.</li>
+      <li>Migrated 50k+ records using Data Loader with 99% data accuracy.</li>
+      <li>Created 20+ reports and dashboards for stakeholders.</li>
+      <li>Implemented REST/SOAP API integrations.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Salesforce Administrator / Developer</h3>
+    <h4>PRD Consulting Services | Jan 2024 - March 2025</h4>
+    <p><strong>Project:</strong> Organon Life Sciences</p>
+    <ul>
+      <li>Configured and customized Sales Cloud for business processes.</li>
+      <li>Developed 10+ Apex Classes and Triggers.</li>
+      <li>Designed 15+ custom objects and 80+ fields.</li>
+      <li>Built Visualforce pages for better user interaction.</li>
+      <li>Automated workflows and approval processes.</li>
+      <li>Created reports and dashboards for sales performance.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Mattel - Contact Center Transformation</h3>
+    <p>
+      Salesforce CRM project focused on customer interaction, case management,
+      consumer data, automation, data migration, system integrations, Apex,
+      LWC, and reporting.
+    </p>
+  </div>
+
+  <div class="project-card">
+    <h3>Organon Life Sciences</h3>
+    <p>
+      Salesforce Sales Cloud implementation for lead management, opportunity
+      tracking, customer data management, workflows, reports, dashboards,
+      and secure data handling.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education & Certification</h2>
+  <p><strong>Certification:</strong> Certified Salesforce Platform Developer-1</p>
+  <p><strong>Education:</strong> Bachelor of Technology in Mechanical Engineering</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p>thirumareddysaikiranreddy@gmail.com</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>Phone</h3>
+      <p>8096152378</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>LinkedIn</h3>
+      <a href="https://www.linkedin.com/in/thirumareddy-saikiranreddy-229060231" target="_blank">
+        View Profile
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Thirumareddy Sai Kiran Reddy | Salesforce Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
